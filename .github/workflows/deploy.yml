@@ -22,9 +22,6 @@ jobs:
           enable-cache: true
           cache-dependency-glob: "uv.lock"
 
-      - name: Install dependencies
-        run: sudo apt install -y pngquant
-
       - name: Install python dependencies
         run: uv sync --all-extras
 
@@ -34,7 +31,7 @@ jobs:
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
 
       - name: Build website
-        run: uv run mkdocs build
+        run: uv run zensical build
 
       - name: Deploy to release/main
         run: |-
