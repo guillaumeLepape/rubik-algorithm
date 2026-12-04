@@ -1,6 +1,6 @@
 services:
   rubik-algorithm:
-    image: lscr.io/linuxserver/nginx:1.30.8@sha256:0b57538c31292eb86ad19e7e4212ea105052b00342d63c069abdde8f3e0c8e57
+    image: lscr.io/linuxserver/nginx:1.30.8@sha256:fbed584b23bac7ceb529ee66bb1e1e652bdbcbabc191442c83144a496c6b9585
     container_name: rubik-algorithm
     restart: unless-stopped
     environment:
