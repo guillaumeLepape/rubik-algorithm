@@ -6,7 +6,7 @@ if TYPE_CHECKING:
 
 
 def render_image(subfolder: str, filename: str, width: int) -> str:
-    return f'<img src="site:images/{subfolder}/{filename}" width="{width}">'
+    return f'<img src="/images/{subfolder}/{filename}" width="{width}">'
 
 
 def render_f2l_tab(tab_title: str, algorithms: list[tuple[str, str]]) -> list[str]:

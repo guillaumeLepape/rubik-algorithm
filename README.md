@@ -8,7 +8,7 @@ A collection of speedcubing algorithms and notes, featuring CFOP method algorith
 
 - **CFOP Algorithm Collection**: Complete set of F2L, OLL, and PLL algorithms
 - **Visual Diagrams**: Each algorithm includes cube state illustrations
-- **Clean Documentation**: MkDocs-powered documentation site
+- **Clean Documentation**: Zensical-powered documentation site
 
 ## What's Included
 
@@ -18,7 +18,7 @@ A collection of speedcubing algorithms and notes, featuring CFOP method algorith
 
 ## Project Structure
 
-- `docs/` - MkDocs documentation source
+- `docs/` - Zensical documentation source
 - `tests/` - Test suite
 
 ## Development
@@ -26,7 +26,7 @@ A collection of speedcubing algorithms and notes, featuring CFOP method algorith
 ### Requirements
 
 - Python 3.11+
-- MkDocs with Material theme
+- [Zensical](https://zensical.org)
 
 ### Running Locally
 
@@ -35,10 +35,10 @@ A collection of speedcubing algorithms and notes, featuring CFOP method algorith
 uv sync
 
 # Serve documentation
-mkdocs serve
+uv run zensical serve
 ```
 
 ## Technologies
 
-- **Documentation**: MkDocs with Material theme
+- **Documentation**: Zensical
 - **Deployment**: Self hosted

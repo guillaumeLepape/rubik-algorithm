@@ -13,10 +13,10 @@ install:
     uv sync
 
 serve:
-    uv run mkdocs serve --livereload
+    uv run zensical serve
 
 build:
-    uv run mkdocs build
+    uv run zensical build
 
 test:
     uv run pytest -vv

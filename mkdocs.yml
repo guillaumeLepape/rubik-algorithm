@@ -3,6 +3,7 @@ site_url: https://rubik.omuforge.com
 
 theme:
   name: material
+  variant: classic
   favicon: images/favicon.png
   palette:
     - scheme: default
@@ -32,11 +33,12 @@ theme:
 
 plugins:
   - search
-  - site-urls
   - macros:
       module_name: macros
-  - privacy
-  - optimize
+  - privacy:
+      # Zensical theme bundles a video player that loads Google ad SDK scripts; skip them
+      assets_exclude:
+        - imasdk.googleapis.com/*
 
 markdown_extensions:
   - toc:

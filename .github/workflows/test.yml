@@ -62,11 +62,8 @@ jobs:
           enable-cache: true
           cache-dependency-glob: "uv.lock"
 
-      - name: Install dependencies
-        run: sudo apt install -y pngquant
-
       - name: Install python dependencies
         run: uv sync
 
       - name: Build website
-        run: uv run mkdocs build --strict
+        run: uv run zensical build --strict
