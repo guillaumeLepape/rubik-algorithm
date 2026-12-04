@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -11,6 +13,8 @@
         <link rel="canonical" href="https://rubik.omuforge.com/oll/">
       
       
+      
+      
         <link rel="prev" href="../f2l/">
       
       
@@ -21,7 +25,7 @@
       
       
       <link rel="icon" href="../images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="zensical-0.1.5">
     
     
       
@@ -29,10 +33,16 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      <link rel="stylesheet" href="../assets/stylesheets/classic/main.0006804e.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/classic/palette.813d4b3f.min.css">
+      
       
       
 
@@ -46,12 +56,12 @@
         
         
         
-        <link rel="stylesheet" href="../assets/external/fonts.googleapis.com/css.49ea35f2.css">
+        <link href="../assets/external/fonts.googleapis.com/css.311234c6.css" rel="stylesheet">
         <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
     
-    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -72,14 +82,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#oll-orient-last-layer" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -92,7 +99,7 @@
 
 <header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href=".." title="Rubik&#39;s Cube Algorithms" class="md-header__button md-logo" aria-label="Rubik's Cube Algorithms" data-md-component="logo">
+    <a href="./.." title="Rubik&#x27;s Cube Algorithms" class="md-header__button md-logo" aria-label="Rubik's Cube Algorithms" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -101,6 +108,7 @@
     <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -125,7 +133,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="light-blue" data-md-color-accent="amber"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="None" data-md-color-scheme="default" data-md-color-primary="light-blue" data-md-color-accent="amber"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
     
       <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -135,7 +143,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="light-blue" data-md-color-accent="amber"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="None" data-md-color-scheme="slate" data-md-color-primary="light-blue" data-md-color-accent="amber"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -155,44 +163,18 @@
         <label class="md-header__button md-icon" for="__search">
           
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <span class="md-visually-hidden">Search</span>
         </label>
-        <div class="md-search" data-md-component="search" role="dialog">
-  <label class="md-search__overlay" for="__search"></label>
-  <div class="md-search__inner" role="search">
-    <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
-      <label class="md-search__icon md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
-      </label>
-      <nav class="md-search__options" aria-label="Search">
-        
-        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
-          
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
-        </button>
-      </nav>
-      
-        <div class="md-search__suggest" data-md-component="search-suggest"></div>
-      
-    </form>
-    <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
-        <div class="md-search-result" data-md-component="search-result">
-          <div class="md-search-result__meta">
-            Initializing search
-          </div>
-          <ol class="md-search-result__list" role="presentation"></ol>
-        </div>
-      </div>
-    </div>
-  </div>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
 </div>
       
     
-    
+    <div class="md-header__source">
+      
+    </div>
   </nav>
   
     
@@ -207,11 +189,8 @@
   
   
     <li class="md-tabs__item">
-      <a href=".." class="md-tabs__link">
+      <a href="./.." class="md-tabs__link">
         
-  
-  
-    
   
   Home
 
@@ -228,11 +207,13 @@
   
   
     
+      
+    
+    
     
       <li class="md-tabs__item md-tabs__item--active">
         <a href="../f2l/" class="md-tabs__link">
           
-  
   
   COFP
 
@@ -270,7 +251,7 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="Rubik&#39;s Cube Algorithms" class="md-nav__button md-logo" aria-label="Rubik's Cube Algorithms" data-md-component="logo">
+    <a href="./.." title="Rubik&#x27;s Cube Algorithms" class="md-nav__button md-logo" aria-label="Rubik's Cube Algorithms" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -288,15 +269,14 @@
   
   
     <li class="md-nav__item">
-      <a href=".." class="md-nav__link">
+      <a href="./.." class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Home
-  
+  Home
 
     
   </span>
@@ -341,8 +321,7 @@
   <span class="md-ellipsis">
     
   
-    COFP
-  
+  COFP
 
     
   </span>
@@ -352,19 +331,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_2">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    COFP
-  
+  COFP
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -377,8 +356,7 @@
   <span class="md-ellipsis">
     
   
-    <img src="/images/f2l/menu_icon.png" width="20"> F2L
-  
+  <img src="/images/f2l/menu_icon.png" width="20"> F2L
 
     
   </span>
@@ -389,10 +367,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
     
@@ -401,7 +379,9 @@
   
     <li class="md-nav__item md-nav__item--active">
       
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+        <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
       
       
         
@@ -414,8 +394,7 @@
   <span class="md-ellipsis">
     
   
-    <img src="/images/oll/menu_icon.png" width="20"> OLL
-  
+  <img src="/images/oll/menu_icon.png" width="20"> OLL
 
     
   </span>
@@ -425,15 +404,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="./" class="md-nav__link md-nav__link--active">
+      <a href="././" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    <img src="/images/oll/menu_icon.png" width="20"> OLL
-  
+  <img src="/images/oll/menu_icon.png" width="20"> OLL
 
     
   </span>
@@ -444,7 +422,8 @@
       
         
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
   
   
   
@@ -453,16 +432,16 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
   <a href="#all-edges-flipped-correctly" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         All edges flipped correctly
-      
+      </span>
     </span>
   </a>
   
@@ -472,9 +451,9 @@
           <li class="md-nav__item">
   <a href="#oll-27" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 27
-      
+      </span>
     </span>
   </a>
   
@@ -483,9 +462,9 @@
           <li class="md-nav__item">
   <a href="#oll-26" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 26
-      
+      </span>
     </span>
   </a>
   
@@ -494,9 +473,9 @@
           <li class="md-nav__item">
   <a href="#oll-21" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 21
-      
+      </span>
     </span>
   </a>
   
@@ -505,9 +484,9 @@
           <li class="md-nav__item">
   <a href="#oll-22" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 22
-      
+      </span>
     </span>
   </a>
   
@@ -516,9 +495,9 @@
           <li class="md-nav__item">
   <a href="#oll-23" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 23
-      
+      </span>
     </span>
   </a>
   
@@ -527,9 +506,9 @@
           <li class="md-nav__item">
   <a href="#oll-24" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 24
-      
+      </span>
     </span>
   </a>
   
@@ -538,9 +517,9 @@
           <li class="md-nav__item">
   <a href="#oll-25" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 25
-      
+      </span>
     </span>
   </a>
   
@@ -554,9 +533,9 @@
         <li class="md-nav__item">
   <a href="#no-edges-flipped-correctly" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         No edges flipped correctly
-      
+      </span>
     </span>
   </a>
   
@@ -566,9 +545,9 @@
           <li class="md-nav__item">
   <a href="#oll-1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 1
-      
+      </span>
     </span>
   </a>
   
@@ -577,9 +556,9 @@
           <li class="md-nav__item">
   <a href="#oll-2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 2
-      
+      </span>
     </span>
   </a>
   
@@ -588,9 +567,9 @@
           <li class="md-nav__item">
   <a href="#oll-3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 3
-      
+      </span>
     </span>
   </a>
   
@@ -599,9 +578,9 @@
           <li class="md-nav__item">
   <a href="#oll-4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 4
-      
+      </span>
     </span>
   </a>
   
@@ -610,9 +589,9 @@
           <li class="md-nav__item">
   <a href="#oll-17" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 17
-      
+      </span>
     </span>
   </a>
   
@@ -621,9 +600,9 @@
           <li class="md-nav__item">
   <a href="#oll-18" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 18
-      
+      </span>
     </span>
   </a>
   
@@ -632,9 +611,9 @@
           <li class="md-nav__item">
   <a href="#oll-19" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 19
-      
+      </span>
     </span>
   </a>
   
@@ -648,21 +627,21 @@
         <li class="md-nav__item">
   <a href="#p-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         "P" shapes
-      
+      </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="&#34;P&#34; shapes">
+    <nav class="md-nav" aria-label="&quot;P&quot; shapes">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#oll-31" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 31
-      
+      </span>
     </span>
   </a>
   
@@ -671,9 +650,9 @@
           <li class="md-nav__item">
   <a href="#oll-32" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 32
-      
+      </span>
     </span>
   </a>
   
@@ -682,9 +661,9 @@
           <li class="md-nav__item">
   <a href="#oll-43" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 43
-      
+      </span>
     </span>
   </a>
   
@@ -693,9 +672,9 @@
           <li class="md-nav__item">
   <a href="#oll-44" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 44
-      
+      </span>
     </span>
   </a>
   
@@ -709,21 +688,21 @@
         <li class="md-nav__item">
   <a href="#w-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         "W" shapes
-      
+      </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="&#34;W&#34; shapes">
+    <nav class="md-nav" aria-label="&quot;W&quot; shapes">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#oll-36" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 36
-      
+      </span>
     </span>
   </a>
   
@@ -732,9 +711,9 @@
           <li class="md-nav__item">
   <a href="#oll-38" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 38
-      
+      </span>
     </span>
   </a>
   
@@ -748,21 +727,21 @@
         <li class="md-nav__item">
   <a href="#l-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         "L" shapes
-      
+      </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="&#34;L&#34; shapes">
+    <nav class="md-nav" aria-label="&quot;L&quot; shapes">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#oll-48" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 48
-      
+      </span>
     </span>
   </a>
   
@@ -771,9 +750,9 @@
           <li class="md-nav__item">
   <a href="#oll-47" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 47
-      
+      </span>
     </span>
   </a>
   
@@ -782,9 +761,9 @@
           <li class="md-nav__item">
   <a href="#oll-53" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 53
-      
+      </span>
     </span>
   </a>
   
@@ -793,9 +772,9 @@
           <li class="md-nav__item">
   <a href="#oll-54" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 54
-      
+      </span>
     </span>
   </a>
   
@@ -804,9 +783,9 @@
           <li class="md-nav__item">
   <a href="#oll-49" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 49
-      
+      </span>
     </span>
   </a>
   
@@ -815,9 +794,9 @@
           <li class="md-nav__item">
   <a href="#oll-50" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 50
-      
+      </span>
     </span>
   </a>
   
@@ -831,21 +810,21 @@
         <li class="md-nav__item">
   <a href="#c-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         "C" shapes
-      
+      </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="&#34;C&#34; shapes">
+    <nav class="md-nav" aria-label="&quot;C&quot; shapes">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#oll-34" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 34
-      
+      </span>
     </span>
   </a>
   
@@ -854,9 +833,9 @@
           <li class="md-nav__item">
   <a href="#oll-46" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 46
-      
+      </span>
     </span>
   </a>
   
@@ -870,21 +849,21 @@
         <li class="md-nav__item">
   <a href="#t-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         "T" shapes
-      
+      </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="&#34;T&#34; shapes">
+    <nav class="md-nav" aria-label="&quot;T&quot; shapes">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#oll-33" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 33
-      
+      </span>
     </span>
   </a>
   
@@ -893,9 +872,9 @@
           <li class="md-nav__item">
   <a href="#oll-45" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 45
-      
+      </span>
     </span>
   </a>
   
@@ -909,21 +888,21 @@
         <li class="md-nav__item">
   <a href="#i-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         "I" shapes
-      
+      </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="&#34;I&#34; shapes">
+    <nav class="md-nav" aria-label="&quot;I&quot; shapes">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#oll-55" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 55
-      
+      </span>
     </span>
   </a>
   
@@ -932,9 +911,9 @@
           <li class="md-nav__item">
   <a href="#oll-56" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 56
-      
+      </span>
     </span>
   </a>
   
@@ -943,9 +922,9 @@
           <li class="md-nav__item">
   <a href="#oll-51" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 51
-      
+      </span>
     </span>
   </a>
   
@@ -954,9 +933,9 @@
           <li class="md-nav__item">
   <a href="#oll-52" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 52
-      
+      </span>
     </span>
   </a>
   
@@ -970,9 +949,9 @@
         <li class="md-nav__item">
   <a href="#square-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Square shapes
-      
+      </span>
     </span>
   </a>
   
@@ -982,9 +961,9 @@
           <li class="md-nav__item">
   <a href="#oll-5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 5
-      
+      </span>
     </span>
   </a>
   
@@ -993,9 +972,9 @@
           <li class="md-nav__item">
   <a href="#oll-6" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 6
-      
+      </span>
     </span>
   </a>
   
@@ -1009,9 +988,9 @@
         <li class="md-nav__item">
   <a href="#big-lightning-bolt-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Big lightning bolt shapes
-      
+      </span>
     </span>
   </a>
   
@@ -1021,9 +1000,9 @@
           <li class="md-nav__item">
   <a href="#oll-39" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 39
-      
+      </span>
     </span>
   </a>
   
@@ -1032,9 +1011,9 @@
           <li class="md-nav__item">
   <a href="#oll-40" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 40
-      
+      </span>
     </span>
   </a>
   
@@ -1048,9 +1027,9 @@
         <li class="md-nav__item">
   <a href="#small-lightning-bolt-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Small lightning bolt shapes
-      
+      </span>
     </span>
   </a>
   
@@ -1060,9 +1039,9 @@
           <li class="md-nav__item">
   <a href="#oll-7" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 7
-      
+      </span>
     </span>
   </a>
   
@@ -1071,9 +1050,9 @@
           <li class="md-nav__item">
   <a href="#oll-8" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 8
-      
+      </span>
     </span>
   </a>
   
@@ -1082,9 +1061,9 @@
           <li class="md-nav__item">
   <a href="#oll-11" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 11
-      
+      </span>
     </span>
   </a>
   
@@ -1093,9 +1072,9 @@
           <li class="md-nav__item">
   <a href="#oll-12" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 12
-      
+      </span>
     </span>
   </a>
   
@@ -1109,9 +1088,9 @@
         <li class="md-nav__item">
   <a href="#fish-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Fish shapes
-      
+      </span>
     </span>
   </a>
   
@@ -1121,9 +1100,9 @@
           <li class="md-nav__item">
   <a href="#oll-9" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 9
-      
+      </span>
     </span>
   </a>
   
@@ -1132,9 +1111,9 @@
           <li class="md-nav__item">
   <a href="#oll-10" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 10
-      
+      </span>
     </span>
   </a>
   
@@ -1143,9 +1122,9 @@
           <li class="md-nav__item">
   <a href="#oll-35" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 35
-      
+      </span>
     </span>
   </a>
   
@@ -1154,9 +1133,9 @@
           <li class="md-nav__item">
   <a href="#oll-37" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 37
-      
+      </span>
     </span>
   </a>
   
@@ -1170,9 +1149,9 @@
         <li class="md-nav__item">
   <a href="#knight-move-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Knight move shapes
-      
+      </span>
     </span>
   </a>
   
@@ -1182,9 +1161,9 @@
           <li class="md-nav__item">
   <a href="#oll-13" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 13
-      
+      </span>
     </span>
   </a>
   
@@ -1193,9 +1172,9 @@
           <li class="md-nav__item">
   <a href="#oll-14" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 14
-      
+      </span>
     </span>
   </a>
   
@@ -1204,9 +1183,9 @@
           <li class="md-nav__item">
   <a href="#oll-15" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 15
-      
+      </span>
     </span>
   </a>
   
@@ -1215,9 +1194,9 @@
           <li class="md-nav__item">
   <a href="#oll-16" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 16
-      
+      </span>
     </span>
   </a>
   
@@ -1231,9 +1210,9 @@
         <li class="md-nav__item">
   <a href="#awkward-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Awkward shapes
-      
+      </span>
     </span>
   </a>
   
@@ -1243,9 +1222,9 @@
           <li class="md-nav__item">
   <a href="#oll-29" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 29
-      
+      </span>
     </span>
   </a>
   
@@ -1254,9 +1233,9 @@
           <li class="md-nav__item">
   <a href="#oll-30" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 30
-      
+      </span>
     </span>
   </a>
   
@@ -1265,9 +1244,9 @@
           <li class="md-nav__item">
   <a href="#oll-41" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 41
-      
+      </span>
     </span>
   </a>
   
@@ -1276,9 +1255,9 @@
           <li class="md-nav__item">
   <a href="#oll-42" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 42
-      
+      </span>
     </span>
   </a>
   
@@ -1292,9 +1271,9 @@
         <li class="md-nav__item">
   <a href="#all-corners-oriented" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         All corners oriented
-      
+      </span>
     </span>
   </a>
   
@@ -1304,9 +1283,9 @@
           <li class="md-nav__item">
   <a href="#oll-28" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 28
-      
+      </span>
     </span>
   </a>
   
@@ -1315,9 +1294,9 @@
           <li class="md-nav__item">
   <a href="#oll-57" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 57
-      
+      </span>
     </span>
   </a>
   
@@ -1326,9 +1305,9 @@
           <li class="md-nav__item">
   <a href="#oll-20" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 20
-      
+      </span>
     </span>
   </a>
   
@@ -1346,10 +1325,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1362,8 +1341,7 @@
   <span class="md-ellipsis">
     
   
-    <img src="/images/pll/menu_icon.png" width="20"> PLL
-  
+  <img src="/images/pll/menu_icon.png" width="20"> PLL
 
     
   </span>
@@ -1374,10 +1352,11 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -1393,10 +1372,12 @@
               
               <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
+                  
                   <div class="md-sidebar__inner">
                     
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
   
   
   
@@ -1405,16 +1386,16 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
   <a href="#all-edges-flipped-correctly" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         All edges flipped correctly
-      
+      </span>
     </span>
   </a>
   
@@ -1424,9 +1405,9 @@
           <li class="md-nav__item">
   <a href="#oll-27" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 27
-      
+      </span>
     </span>
   </a>
   
@@ -1435,9 +1416,9 @@
           <li class="md-nav__item">
   <a href="#oll-26" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 26
-      
+      </span>
     </span>
   </a>
   
@@ -1446,9 +1427,9 @@
           <li class="md-nav__item">
   <a href="#oll-21" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 21
-      
+      </span>
     </span>
   </a>
   
@@ -1457,9 +1438,9 @@
           <li class="md-nav__item">
   <a href="#oll-22" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 22
-      
+      </span>
     </span>
   </a>
   
@@ -1468,9 +1449,9 @@
           <li class="md-nav__item">
   <a href="#oll-23" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 23
-      
+      </span>
     </span>
   </a>
   
@@ -1479,9 +1460,9 @@
           <li class="md-nav__item">
   <a href="#oll-24" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 24
-      
+      </span>
     </span>
   </a>
   
@@ -1490,9 +1471,9 @@
           <li class="md-nav__item">
   <a href="#oll-25" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 25
-      
+      </span>
     </span>
   </a>
   
@@ -1506,9 +1487,9 @@
         <li class="md-nav__item">
   <a href="#no-edges-flipped-correctly" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         No edges flipped correctly
-      
+      </span>
     </span>
   </a>
   
@@ -1518,9 +1499,9 @@
           <li class="md-nav__item">
   <a href="#oll-1" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 1
-      
+      </span>
     </span>
   </a>
   
@@ -1529,9 +1510,9 @@
           <li class="md-nav__item">
   <a href="#oll-2" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 2
-      
+      </span>
     </span>
   </a>
   
@@ -1540,9 +1521,9 @@
           <li class="md-nav__item">
   <a href="#oll-3" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 3
-      
+      </span>
     </span>
   </a>
   
@@ -1551,9 +1532,9 @@
           <li class="md-nav__item">
   <a href="#oll-4" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 4
-      
+      </span>
     </span>
   </a>
   
@@ -1562,9 +1543,9 @@
           <li class="md-nav__item">
   <a href="#oll-17" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 17
-      
+      </span>
     </span>
   </a>
   
@@ -1573,9 +1554,9 @@
           <li class="md-nav__item">
   <a href="#oll-18" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 18
-      
+      </span>
     </span>
   </a>
   
@@ -1584,9 +1565,9 @@
           <li class="md-nav__item">
   <a href="#oll-19" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 19
-      
+      </span>
     </span>
   </a>
   
@@ -1600,21 +1581,21 @@
         <li class="md-nav__item">
   <a href="#p-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         "P" shapes
-      
+      </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="&#34;P&#34; shapes">
+    <nav class="md-nav" aria-label="&quot;P&quot; shapes">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#oll-31" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 31
-      
+      </span>
     </span>
   </a>
   
@@ -1623,9 +1604,9 @@
           <li class="md-nav__item">
   <a href="#oll-32" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 32
-      
+      </span>
     </span>
   </a>
   
@@ -1634,9 +1615,9 @@
           <li class="md-nav__item">
   <a href="#oll-43" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 43
-      
+      </span>
     </span>
   </a>
   
@@ -1645,9 +1626,9 @@
           <li class="md-nav__item">
   <a href="#oll-44" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 44
-      
+      </span>
     </span>
   </a>
   
@@ -1661,21 +1642,21 @@
         <li class="md-nav__item">
   <a href="#w-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         "W" shapes
-      
+      </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="&#34;W&#34; shapes">
+    <nav class="md-nav" aria-label="&quot;W&quot; shapes">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#oll-36" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 36
-      
+      </span>
     </span>
   </a>
   
@@ -1684,9 +1665,9 @@
           <li class="md-nav__item">
   <a href="#oll-38" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 38
-      
+      </span>
     </span>
   </a>
   
@@ -1700,21 +1681,21 @@
         <li class="md-nav__item">
   <a href="#l-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         "L" shapes
-      
+      </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="&#34;L&#34; shapes">
+    <nav class="md-nav" aria-label="&quot;L&quot; shapes">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#oll-48" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 48
-      
+      </span>
     </span>
   </a>
   
@@ -1723,9 +1704,9 @@
           <li class="md-nav__item">
   <a href="#oll-47" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 47
-      
+      </span>
     </span>
   </a>
   
@@ -1734,9 +1715,9 @@
           <li class="md-nav__item">
   <a href="#oll-53" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 53
-      
+      </span>
     </span>
   </a>
   
@@ -1745,9 +1726,9 @@
           <li class="md-nav__item">
   <a href="#oll-54" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 54
-      
+      </span>
     </span>
   </a>
   
@@ -1756,9 +1737,9 @@
           <li class="md-nav__item">
   <a href="#oll-49" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 49
-      
+      </span>
     </span>
   </a>
   
@@ -1767,9 +1748,9 @@
           <li class="md-nav__item">
   <a href="#oll-50" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 50
-      
+      </span>
     </span>
   </a>
   
@@ -1783,21 +1764,21 @@
         <li class="md-nav__item">
   <a href="#c-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         "C" shapes
-      
+      </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="&#34;C&#34; shapes">
+    <nav class="md-nav" aria-label="&quot;C&quot; shapes">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#oll-34" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 34
-      
+      </span>
     </span>
   </a>
   
@@ -1806,9 +1787,9 @@
           <li class="md-nav__item">
   <a href="#oll-46" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 46
-      
+      </span>
     </span>
   </a>
   
@@ -1822,21 +1803,21 @@
         <li class="md-nav__item">
   <a href="#t-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         "T" shapes
-      
+      </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="&#34;T&#34; shapes">
+    <nav class="md-nav" aria-label="&quot;T&quot; shapes">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#oll-33" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 33
-      
+      </span>
     </span>
   </a>
   
@@ -1845,9 +1826,9 @@
           <li class="md-nav__item">
   <a href="#oll-45" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 45
-      
+      </span>
     </span>
   </a>
   
@@ -1861,21 +1842,21 @@
         <li class="md-nav__item">
   <a href="#i-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         "I" shapes
-      
+      </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="&#34;I&#34; shapes">
+    <nav class="md-nav" aria-label="&quot;I&quot; shapes">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#oll-55" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 55
-      
+      </span>
     </span>
   </a>
   
@@ -1884,9 +1865,9 @@
           <li class="md-nav__item">
   <a href="#oll-56" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 56
-      
+      </span>
     </span>
   </a>
   
@@ -1895,9 +1876,9 @@
           <li class="md-nav__item">
   <a href="#oll-51" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 51
-      
+      </span>
     </span>
   </a>
   
@@ -1906,9 +1887,9 @@
           <li class="md-nav__item">
   <a href="#oll-52" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 52
-      
+      </span>
     </span>
   </a>
   
@@ -1922,9 +1903,9 @@
         <li class="md-nav__item">
   <a href="#square-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Square shapes
-      
+      </span>
     </span>
   </a>
   
@@ -1934,9 +1915,9 @@
           <li class="md-nav__item">
   <a href="#oll-5" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 5
-      
+      </span>
     </span>
   </a>
   
@@ -1945,9 +1926,9 @@
           <li class="md-nav__item">
   <a href="#oll-6" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 6
-      
+      </span>
     </span>
   </a>
   
@@ -1961,9 +1942,9 @@
         <li class="md-nav__item">
   <a href="#big-lightning-bolt-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Big lightning bolt shapes
-      
+      </span>
     </span>
   </a>
   
@@ -1973,9 +1954,9 @@
           <li class="md-nav__item">
   <a href="#oll-39" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 39
-      
+      </span>
     </span>
   </a>
   
@@ -1984,9 +1965,9 @@
           <li class="md-nav__item">
   <a href="#oll-40" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 40
-      
+      </span>
     </span>
   </a>
   
@@ -2000,9 +1981,9 @@
         <li class="md-nav__item">
   <a href="#small-lightning-bolt-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Small lightning bolt shapes
-      
+      </span>
     </span>
   </a>
   
@@ -2012,9 +1993,9 @@
           <li class="md-nav__item">
   <a href="#oll-7" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 7
-      
+      </span>
     </span>
   </a>
   
@@ -2023,9 +2004,9 @@
           <li class="md-nav__item">
   <a href="#oll-8" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 8
-      
+      </span>
     </span>
   </a>
   
@@ -2034,9 +2015,9 @@
           <li class="md-nav__item">
   <a href="#oll-11" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 11
-      
+      </span>
     </span>
   </a>
   
@@ -2045,9 +2026,9 @@
           <li class="md-nav__item">
   <a href="#oll-12" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 12
-      
+      </span>
     </span>
   </a>
   
@@ -2061,9 +2042,9 @@
         <li class="md-nav__item">
   <a href="#fish-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Fish shapes
-      
+      </span>
     </span>
   </a>
   
@@ -2073,9 +2054,9 @@
           <li class="md-nav__item">
   <a href="#oll-9" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 9
-      
+      </span>
     </span>
   </a>
   
@@ -2084,9 +2065,9 @@
           <li class="md-nav__item">
   <a href="#oll-10" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 10
-      
+      </span>
     </span>
   </a>
   
@@ -2095,9 +2076,9 @@
           <li class="md-nav__item">
   <a href="#oll-35" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 35
-      
+      </span>
     </span>
   </a>
   
@@ -2106,9 +2087,9 @@
           <li class="md-nav__item">
   <a href="#oll-37" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 37
-      
+      </span>
     </span>
   </a>
   
@@ -2122,9 +2103,9 @@
         <li class="md-nav__item">
   <a href="#knight-move-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Knight move shapes
-      
+      </span>
     </span>
   </a>
   
@@ -2134,9 +2115,9 @@
           <li class="md-nav__item">
   <a href="#oll-13" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 13
-      
+      </span>
     </span>
   </a>
   
@@ -2145,9 +2126,9 @@
           <li class="md-nav__item">
   <a href="#oll-14" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 14
-      
+      </span>
     </span>
   </a>
   
@@ -2156,9 +2137,9 @@
           <li class="md-nav__item">
   <a href="#oll-15" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 15
-      
+      </span>
     </span>
   </a>
   
@@ -2167,9 +2148,9 @@
           <li class="md-nav__item">
   <a href="#oll-16" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 16
-      
+      </span>
     </span>
   </a>
   
@@ -2183,9 +2164,9 @@
         <li class="md-nav__item">
   <a href="#awkward-shapes" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Awkward shapes
-      
+      </span>
     </span>
   </a>
   
@@ -2195,9 +2176,9 @@
           <li class="md-nav__item">
   <a href="#oll-29" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 29
-      
+      </span>
     </span>
   </a>
   
@@ -2206,9 +2187,9 @@
           <li class="md-nav__item">
   <a href="#oll-30" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 30
-      
+      </span>
     </span>
   </a>
   
@@ -2217,9 +2198,9 @@
           <li class="md-nav__item">
   <a href="#oll-41" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 41
-      
+      </span>
     </span>
   </a>
   
@@ -2228,9 +2209,9 @@
           <li class="md-nav__item">
   <a href="#oll-42" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 42
-      
+      </span>
     </span>
   </a>
   
@@ -2244,9 +2225,9 @@
         <li class="md-nav__item">
   <a href="#all-corners-oriented" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         All corners oriented
-      
+      </span>
     </span>
   </a>
   
@@ -2256,9 +2237,9 @@
           <li class="md-nav__item">
   <a href="#oll-28" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 28
-      
+      </span>
     </span>
   </a>
   
@@ -2267,9 +2248,9 @@
           <li class="md-nav__item">
   <a href="#oll-57" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 57
-      
+      </span>
     </span>
   </a>
   
@@ -2278,9 +2259,9 @@
           <li class="md-nav__item">
   <a href="#oll-20" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         OLL 20
-      
+      </span>
     </span>
   </a>
   
@@ -2303,9 +2284,9 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
-
 
 
 <h1 id="oll-orient-last-layer">OLL (Orient Last Layer)<a class="headerlink" href="#oll-orient-last-layer" title="Permanent link">&para;</a></h1>
@@ -2703,6 +2684,8 @@
 
 
 
+
+
                 
               </article>
             </div>
@@ -2727,8 +2710,8 @@
   
   
     Made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
     </a>
   
 </div>
@@ -2738,20 +2721,26 @@
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
-      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
+      
+<div class="md-progress" data-md-component="progress" role="progressbar" aria-label="Loading"></div>
     
     
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.expand", "navigation.top", "navigation.instant", "navigation.instant.prefetch", "navigation.instant.progress", "navigation.tabs", "navigation.tabs.sticky", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.expand","navigation.top","navigation.instant","navigation.instant.prefetch","navigation.instant.progress","navigation.tabs","navigation.tabs.sticky","search.suggest","toc.follow"],"redirect":null,"search":"../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
     
     
-      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../assets/javascripts/bundle.ef37db6d.min.js"></script>
+      
       
     
   </body>
